@@ -35,7 +35,7 @@ body {
 }
 
 .sub {
-  color: white;
+  color: black;
 }
 
 .nav ul {
@@ -48,7 +48,7 @@ body {
 }
 
 .nav ul li a {
-  color: #030303;
+  color: #333;
   font-weight: 600;
 }
 
@@ -82,7 +82,7 @@ body {
 .btn {
   display: inline-block;
   background: #007bff;
-  color: black;
+  color: white;
   padding: 10px 18px;
   border-radius: 6px;
   font-weight: 600;
@@ -170,3 +170,4 @@ button {
   margin-top: 40px;
 
 }
+
